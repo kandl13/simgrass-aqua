@@ -1,0 +1,82 @@
+name: SimGrass
+version: '1.0'
+main: net.dungeonsgo.simGrass.Main
+api-version: '1.21'
+prefix: SG
+authors: [ AquaTB ]
+description: SimGrass' Plugin
+website: N/A
+softdepend: [ LuckPerms, PlaceholderAPI, WorldGuard, FancyHolograms, Citizens ]
+commands:
+  stat:
+    permission: sg.stat
+    aliases: [ s ]
+    description: Modify stats via command
+    usage: /s <player> <action> [stat] [value]
+  discord:
+    description: Link to discord server
+    usage: /discord
+  buycredits:
+    permission: sg.rank.buy
+    description: System command that executes when a player buys credits
+    usage: /buycredits <player> <amount>
+  hide:
+    description: Hides people in your area
+    usage: /hide
+  milestone:
+    description: Milestone command
+    usage: /milestone
+  spawn:
+    description: Teleports player to spawn
+    usage: /spawn
+  creditshop:
+    description: Credit shop command
+    usage: /creditshop
+    aliases: [ credits, credit ]
+  glow:
+    description: Glow command
+    usage: /glow
+    permission: sg.glow
+  store:
+    description: Store command
+    usage: /store
+  pets:
+    description: Pets command
+    usage: /pets
+    aliases: [ pet ]
+  automine:
+    description: Automine command
+    usage: /automine
+  fakepet:
+    description: Fakepet command
+    usage: /fakepet <player>
+    permission: sg.fakepet
+  warp:
+    description: Warp command
+    usage: /warp
+    permission: sg.warp
+  wool:
+    description: Wool command
+    usage: /wool
+  worldevent:
+    description: Worldevent command
+    usage: /worldevent
+permissions:
+  sg.stat:
+    default: false
+  sg.rank.vip:
+    default: false
+  sg.rank.mvp:
+    default: false
+  sg.rank.svp:
+    default: false
+  sg.rank.legend:
+    default: false
+  sg.rank.mystic:
+    default: false
+  sg.rank.godly:
+    default: false
+  sg.glow:
+    default: false
+  sg.warp:
+    default: false
